@@ -93,3 +93,6 @@ Teams will then take turns reading the sentence out loud in ascending order (4th
 ## Boom Cup
 
 ## Flip Cup
+
+# Spectator Mode
+	Spectators may heckle, encourage, assist, laugh, point, point and laugh, laugh and point and generally enjoy themselves with no detriment if they are not on a team.
