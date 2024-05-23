@@ -1,4 +1,5 @@
-# Beerlympics 2024
+# Beerlympics
+Hello ! It seems you have either wandered too far into wisconsin culture, or you have been invited to a beerlympics event !
 
 ## Gameplay
 * The Beerlympics are multiple beer-drinking related events organized into competition.
