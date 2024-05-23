@@ -27,12 +27,12 @@ Team Parkour - Parker, Noah, Another Noah, Jos, Allie, Patrick - 16 stars
 //////////////////////////// PASSIVE GAMES ////////////////////////////////////
 
 ## Daylong Icing
-	Proccing this event will result in losing 1 points for your team if you cannot finish the drink
+	Proccing this event will result in losing 1/2 points for your team if you cannot finish the drink
 ***The Referee*** will hide Smirnoff Ices around the household at the start of the Beerlympics.
 Should you lay eyes upon one, you must immediately announce it and chug the bottle.
 
 ## Bull-Moose
-	Being Bull-Moose'd will result in losing 1 point for your team
+	Being Bull-Moose'd will result in losing 1/2 point for your team
 All players must designate one **beer** hand to use for the day. Anytime a player is caught drinking a drink with their non-**beer** hand, they can be called out by saying "Bull Moose !". Upon being Bull-Moose'd, they must finish the drink currently in their hand.
 
 
