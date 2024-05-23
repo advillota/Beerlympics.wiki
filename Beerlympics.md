@@ -1,21 +1,15 @@
 # Beerlympics 2024
 
-////////////////////////////// CONTESTANTS ////////////////////////////////////
+## Contestants
 
-5 Stars ;
-Eysan, Wyn, Chase, Parker
-4 Stars ;
-Noah, Mo, Maggie, Patrick
-3 Stars ;
-Shayfer, May, Soph, Anne, Remmy
-2 Stars ;
-Syd, Allie, Xoe, Oliver
-1 Stars;
-Jos, Neha, Noah 2
+* 5 Stars ; Eysan, Wyn, Chase, Parker
+* 4 Stars ; Noah, Mo, Maggie, Patrick
+* 3 Stars ; Shayfer, May, Soph, Anne, Remmy
+* 2 Stars ; Syd, Allie, Xoe, Oliver
+* 1 Stars ; Jos, Neha, Noah 2
+ 
 
-UNSELECTED AGENTS : 
-
-
+## Teams
 4 Mortals 1 Vial - Chase, Xoe, Soph, May, Mo - 16 stars
 
 Juicy Pickle - Wyn, Maggie, Dylan, Shayfer, Neha - 17 stars
@@ -52,11 +46,11 @@ All members of each team will tape one of their hands to a **40 oz** prior to st
 Upon starting, each team must collectively finish the **40 oz**, as well as a **Four Loko**
 poured in once the **40 oz** is low. 
 
-## Rotating Game Mode - Mario Kart, Mario Tennis, Smash Bros
+## Rotating Game Mode - Mario Kart, Mario Tennis, Smash Bros, Tekken, Godzilla
 	Teams will wager Points on this event, winner takes all.
-Upon being spun, the spinning team will declare a team they wish to challenge, and 
-the **Points** they wish to gamble. Each team will send one champion to represent them. 
-If one player has already been a champion, a different player must step forth until 
+Upon being spun, the spinning team will declare a team they wish to challenge, the game they wish to play, and 
+the **Points** they wish to gamble. Each team will send one ***Champion*** to represent them. 
+If one player has already been a ***Champion***, a different player must step forth until 
 all players have gone.
 
 ## Chug Off
@@ -64,3 +58,24 @@ all players have gone.
 ***The Referee*** will set a timer and issue a game start call. Teams must finish as 
 many **beers** as they can, as fast as they can. 
 
+## Titanic 
+	Teams will be awarded points scaled on how long they stay in this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+Every round each team must send one player to pour liquor in a *shot glass* floating in **beer**. 
+Rounds will continue until one team sinks the glass, which they will have to drink. 
+Upon sinking *The Ship*, your team is out.
+
+## Tallboy Roulette 
+	Teams will be awarded points scaled on how quickly they finish this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+Teams will select tallboys from the pile to drink.
+
+## Straight Face
+	Teams will be awarded points scaled on how long they stay in this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+Each round teams will write a sentence on a piece of paper and pass it to the team above them in the rankings (1st will pass to 4th).
+Teams will then take turns reading the sentence out loud in ascending order (4th to 1st). If any player laughs, that team is out.
+
+## Boom Cup
+
+## Flip Cup
