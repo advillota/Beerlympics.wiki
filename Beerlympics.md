@@ -1,18 +1,62 @@
-# Beerlympics
-Hello ! It seems you have either wandered too far into wisconsin culture, or you have been invited to a beerlympics event !
+# Beerlympics 2024
 
-## Gameplay
-* The Beerlympics are multiple beer-drinking related events organized into competition.
-* Teams are ranked by points that are increased/decreased throughout the course of the event.
-* Activities are chosen round-robin style with each team captain spinning *The Wheel*. Some activities require all participants, some activities will be direct challenges. 
+////////////////////////////// CONTESTANTS ////////////////////////////////////
+
+5 Stars ;
+Eysan, Wyn, Chase, Parker
+4 Stars ;
+Noah, Mo, Maggie, Patrick
+3 Stars ;
+Shayfer, May, Soph, Anne, Remmy
+2 Stars ;
+Syd, Allie, Xoe, Oliver
+1 Stars;
+Jos, Neha, Noah 2
+
+UNSELECTED AGENTS : 
 
 
-## Skips 
-* Each team gets one opportunity to **Skip** an event after rolling it on the wheel.
-* In order for a team to use their skip, the majority must decide to skip.
-* If a team refuses an event *without* a **Skip**, they must face punishment of ***1 Drink***
+4 Mortals 1 Vial - Chase, Xoe, Soph, May, Mo - 16 stars
 
-## Points 
-* Points are awarded by completing activities. Points are removed by special clause. 
-* Each Activity has points scaled based on its contents
+Juicy Pickle - Wyn, Maggie, Dylan, Shayfer, Neha - 17 stars
+
+Bottomless Bottoms - Eysan, Syd, Anne, Remmy, Oliver - 15 stars
+
+Team Parkour - Parker, Noah, Another Noah, Jos, Allie, Patrick - 16 stars
+
+
+
+----------------------------REFEREE ; MITCHELL SILVA --------------------------
+
+//////////////////////////// EVENTS AND RULES /////////////////////////////////
+
+## Beer Relay Race 
+	Teams will be awarded points scaled on how quickly they finish this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+Teams will determine a relay order prior to starting this event. Upon starting, 
+the first player will start their drink. No other player may start theirs until
+the player ahead of them finishes theirs. A team has finished when ALL players 
+finish their drinks.
+
+## Simon Says 
+	Teams will be awarded points scaled on how long they stay in this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+Jurisdiction of this event is up to The Referee. A team is considered in the event
+up until every player of the team is out. Should the game take too long and be 
+ended by The Referee, ties will be won by number of players per team remaining
+
+## Edward Sidewalk Slammers
+	Teams will be awarded points scaled on how quickly they finish this event.
+	First Place: 4 Points | Second Place: 2 Points  |  Third Place : 1 Points
+All members of each team will tape one of their hands to a 40 oz prior to starting. 
+Upon starting, each team must collectively finish the 40 oz, as well as a four loko
+poured in once the 40 oz is low. 
+
+## Rotating Game Mode - Mario Kart, Mario Tennis, Smash Bros
+	Teams will wager points on this event, winner takes all.
+Upon being spun, the spinning team will declare a team they wish to challenge, and 
+the points they wish to gamble. Each team will send one champion to represent them. 
+If one player has already been a champion, a different player must step forth until 
+all players have gone.
+
 
