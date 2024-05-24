@@ -2,7 +2,7 @@
 
 ## Contestants
 
-* 5 Stars ; Eysan, Wyn, Chase, Parker
+* 5 Stars ; Eysan, Wyn, Chase, Parker, Althea
 * 4 Stars ; Noah, Mo, Maggie, Patrick
 * 3 Stars ; Shayfer, May, Soph, Anne, Remmy
 * 2 Stars ; Syd, Allie, Xoe, Oliver
@@ -14,9 +14,9 @@
 
 Juicy Pickle - Wyn, Maggie, Dylan, Shayfer, Neha - 17 stars
 
-Bottomless Bottoms - Eysan, Syd, Anne, Remmy, Oliver - 15 stars
+Bottomless Bottoms - Eysan, Syd, Anne, Remmy, Parker  - 17 stars
 
-Team Parkour - Parker, Noah, Another Noah, Jos, Allie, Patrick - 16 stars
+Team Parkour -  Noah, Althea, Another Noah, Jos, Allie, Patrick - 17 stars
 
 
 
