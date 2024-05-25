@@ -5,18 +5,18 @@
 * 5 Stars ; Eysan, Wyn, Chase, Parker, Althea
 * 4 Stars ; Noah, Mo, Maggie, Patrick
 * 3 Stars ; Shayfer, May, Soph, Anne, Remmy
-* 2 Stars ; Syd, Allie, Xoe, Oliver
+* 2 Stars ; Syd, Allie, Xoe, Oliver, Adan
 * 1 Stars ; Jos, Neha, Noah 2
  
 
 ## Teams
-4 Mortals 1 Vial - Chase, Xoe, Soph, May, Mo - 16 stars
+4 Mortals 1 Vial - Chase, Xoe, Soph, May, Mo, Adan, Allie- 20 stars
 
-Juicy Pickle - Wyn, Maggie, Dylan, Shayfer, Neha - 17 stars
+Juicy Pickle - Wyn, Maggie, Dylan, Shayfer, Neha, Patrick - 21 stars
 
-Bottomless Bottoms - Eysan, Syd, Anne, Remmy, Parker  - 17 stars
+Bottomless Bottoms - Eysan, Syd, Anne, Remmy, Parker, Oliver  - 19 stars
 
-Team Parkour -  Noah, Althea, Another Noah, Jos, Allie, Patrick - 17 stars
+Team Parkour - 
 
 
 
